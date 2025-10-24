@@ -62,22 +62,18 @@
 .winner{
   color: white;
   text-align: center;
+  position: relative;
+  top: 70%;
 }
 
 .winner .AI{
   visibility: hidden;
-  position: relative;
-  bottom: 2vw;
 }
 
 .winner .pl{
   visibility: hidden;
-  position: relative;
-  bottom: 10vw;
 }
 
 .winner .dw{
   visibility: hidden;
-  position: relative;
-  bottom: 17vw;
 }
